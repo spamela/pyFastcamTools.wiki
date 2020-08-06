@@ -2,7 +2,7 @@ Welcome to the pyFastcamTools wiki.<br/>
 Here are some basic info about how to use the tools to read the fast-camera data.<br/>
 
 # Python packages
-Before running, you'll need to make sure you have a few packages installed.<br/>
+Before running, you'll need to make sure you have a few packages installed, particularly open-cv, the main reading package.<br/>
 On Ubuntu, these can be installed with
 
 ```
